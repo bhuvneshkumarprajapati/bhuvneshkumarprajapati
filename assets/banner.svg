@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220">
+<defs>
+<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#09131e"/><stop offset="1" stop-color="#261549"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffac60"/><stop offset="1" stop-color="#ff16ce"/></linearGradient>
+<pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#6881ac" opacity=".3"/></pattern>
+</defs>
+<rect width="1000" height="220" rx="16" fill="url(#sky)"/>
+<rect width="1000" height="220" fill="url(#dots)"/>
+<circle cx="848" cy="105" r="73" fill="url(#sun)"/>
+<path stroke="#20183c" stroke-width="5" d="M770 93h155M770 107h155M770 121h155M770 135h155"/>
+<path fill="#10172e" stroke="#987aff" stroke-width="2" d="M648 186l91-75 48 37 36-21 43 29 81-69 53 44v64H648Z"/>
+<path fill="#090f20" stroke="#2de2ea" stroke-width="2" d="M615 219l129-70 63 30 50-19 52 12 91-43v90"/>
+<g font-family="monospace" fill="#46feba"><text x="42" y="52" font-size="16" letter-spacing="3">▶ PLAYER 01  /  BKP</text>
+<text x="40" y="113" font-weight="bold" font-size="42" fill="#f4f7ff">Bhuvnesh Kumar Prajapati</text>
+<text x="42" y="162" font-size="20" fill="#66eeff">$ backend development + workflow automation</text>
+<path fill="#46feba" d="M567 145h11v20h-11z"><animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite"/></path></g></svg>
