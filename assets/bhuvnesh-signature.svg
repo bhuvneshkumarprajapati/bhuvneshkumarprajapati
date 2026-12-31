@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168">
+<title>Bhuvnesh • Press start to continue</title>
+<defs>
+ <linearGradient id="night" x1="0" x2="0" y1="0" y2="1">
+  <stop stop-color="#203770"/><stop offset="1" stop-color="#101736"/>
+ </linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes wave{to{transform:translateX(-1000px)}}
+.wave0{animation:wave 14s linear infinite}
+.wave1{animation:wave 11s linear infinite reverse}
+.wave2{animation:wave 8s linear infinite}
+@keyframes play{50%{opacity:.38;transform:translateX(6px)}}
+.play{animation:play 2.5s ease-in-out infinite}
+}
+</style>
+<g transform="translate(0 38)"><path class="wave0" fill="#583a9f" d="M0 0 q250 -44 500 0t500 0 q250 -44 500 0t500 0v178H0Z"/></g>
+<g transform="translate(0 51)"><path class="wave1" fill="#354da6" d="M0 0 q250 -40 500 0t500 0 q250 -40 500 0t500 0v178H0Z"/></g>
+<g transform="translate(0 64)"><path class="wave2" fill="url(#night)" d="M0 0 q250 -42 500 0t500 0 q250 -42 500 0t500 0v178H0Z"/></g>
+
+<g font-family="monospace" text-anchor="middle" font-weight="bold">
+ <text x="500" y="109" font-size="39" letter-spacing="-1"><tspan fill="#51ffbe">&lt;</tspan><tspan fill="#f0f8ff">Bhuvnesh</tspan><tspan fill="#63e6ff"> /</tspan><tspan fill="#51ffbe">&gt;</tspan></text>
+ <text x="500" y="143" font-size="16" letter-spacing="3" fill="#acccff">PRESS START TO CONTINUE</text>
+</g>
+<g fill="#57ffbe">
+ <g transform="translate(304 137)"><path class="play" d="M0 -7l9 7-9 7zM14 -7l9 7-9 7z"/></g>
+ <g transform="translate(696 137) scale(-1 1)"><path class="play" d="M0 -7l9 7-9 7zM14 -7l9 7-9 7z"/></g>
+</g>
+</svg>

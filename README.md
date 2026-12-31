@@ -1,4 +1,4 @@
-![Bhuvnesh Kumar Prajapati — Backend development, blockchain and workflow automation](assets/banner.svg)
+![Bhuvnesh Kumar Prajapati — Backend development, blockchain and workflow automation](assets/bhuvnesh-banner.svg)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bhuvneshkumarprajapati&label=PLAYER+VIEWS&color=008751&style=for-the-badge" alt="Profile views">
@@ -90,4 +90,4 @@ I’m Bhuvnesh, a Computer Science student who builds backend services for tasks
   <a href="https://www.linkedin.com/in/bhuvnesh-kumar-prajapati/"><img src="https://img.shields.io/badge/LinkedIn-0969da?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
-![BKP • Press start to continue](assets/footer.svg)
+![Bhuvnesh • Press start to continue](assets/bhuvnesh-signature.svg)
