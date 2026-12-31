@@ -43,7 +43,7 @@ I’m exploring how AI can help with repetitive steps in business workflows.
 
 ## 🏆 `> unlock --achievements`
 
-<p align="center"><img src="assets/awards.svg" alt="250+ LeetCode problems solved • 12 ChainTrace checks passed • 3 featured builds"></p>
+<p align="center"><img src="assets/awards.svg" alt="90+ pull requests merged • 12 ChainTrace checks passed • 3 featured builds"></p>
 
 ## 🐍 `> ./snake.exe --eat-contributions`
 
@@ -54,7 +54,7 @@ I’m exploring how AI can help with repetitive steps in business workflows.
 ```diff
 + [ACTIVE]   🚀 Building APIs with Python and Java
 + [ACTIVE]   ⛓️ Working on product verification with Solidity
-+ [ACTIVE]   💻 Practicing DSA • 250+ LeetCode problems solved
++ [ACTIVE]   💻 Practicing data structures and algorithms
 ! [PENDING]  🤖 Explore AI for business workflow automation
 ! [PENDING]  🧩 Reach 300 LeetCode problems
 - [LOCKED]   👑 Boss fight • Combine AI, APIs and Web3 in one app
