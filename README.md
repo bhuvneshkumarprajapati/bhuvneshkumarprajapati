@@ -74,12 +74,12 @@ I’m Bhuvnesh, a Computer Science student who builds backend services for tasks
 
 | Skill | Project coverage | Share |
 | :--- | :---: | ---: |
-| 🌐 REST APIs | <img src="assets/bar-3.svg" alt="3 of 3 projects"> | **100%** |
-| 🗄️ Databases | <img src="assets/bar-2.svg" alt="2 of 3 projects"> | **67%** |
-| ⚙️ GitHub Actions | <img src="assets/bar-2.svg" alt="2 of 3 projects"> | **67%** |
-| 🐍 Python | <img src="assets/bar-1.svg" alt="1 of 3 projects"> | **33%** |
-| ☕ Java | <img src="assets/bar-1.svg" alt="1 of 3 projects"> | **33%** |
-| ⛓️ Solidity | <img src="assets/bar-1.svg" alt="1 of 3 projects"> | **33%** |
+| 🌐 REST APIs | <img src="assets/coverage-rest.svg" alt="3 of 3 projects"> | **100%** |
+| 🗄️ Databases | <img src="assets/coverage-db.svg" alt="2 of 3 projects"> | **67%** |
+| ⚙️ GitHub Actions | <img src="assets/coverage-actions.svg" alt="2 of 3 projects"> | **67%** |
+| 🐍 Python | <img src="assets/coverage-python.svg" alt="1 of 3 projects"> | **33%** |
+| ☕ Java | <img src="assets/coverage-java.svg" alt="1 of 3 projects"> | **33%** |
+| ⛓️ Solidity | <img src="assets/coverage-solidity.svg" alt="1 of 3 projects"> | **33%** |
 
 </div>
 

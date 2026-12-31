@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="22" viewBox="0 0 150 22">
+<title>1 of 3 projects</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes wave {
+    0%, 38%, 100% { transform:scaleY(1); fill-opacity:0 }
+    16% { transform:scaleY(1.24); fill-opacity:.95 }
+  }
+  .segment { transform-origin:0 11px; animation:wave 2.8s ease-in-out infinite }
+}
+</style>
+<defs>
+  <linearGradient id="color" gradientUnits="userSpaceOnUse" x1="4" x2="50">
+    <stop stop-color="#6a97ff"/><stop offset="1" stop-color="#bda4ff"/>
+  </linearGradient>
+</defs>
+<rect width="150" height="22" rx="6" fill="#182335"/>
+<g class="segment" fill-opacity="0" style="animation-delay:-3.300s"><rect x="4" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="4" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-2.807s"><rect x="16" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="16" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-2.313s"><rect x="28" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="28" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-1.820s"><rect x="40" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="40" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<rect x="52" y="5" width="10" height="12" rx="2" fill="#344259"/>
+<rect x="64" y="5" width="10" height="12" rx="2" fill="#344259"/>
+<rect x="76" y="5" width="10" height="12" rx="2" fill="#344259"/>
+<rect x="88" y="5" width="10" height="12" rx="2" fill="#344259"/>
+<rect x="100" y="5" width="10" height="12" rx="2" fill="#344259"/>
+<rect x="112" y="5" width="10" height="12" rx="2" fill="#344259"/>
+<rect x="124" y="5" width="10" height="12" rx="2" fill="#344259"/>
+<rect x="136" y="5" width="10" height="12" rx="2" fill="#344259"/>
+</svg>

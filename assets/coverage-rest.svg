@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="22" viewBox="0 0 150 22">
+<title>3 of 3 projects</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes wave {
+    0%, 38%, 100% { transform:scaleY(1); fill-opacity:0 }
+    16% { transform:scaleY(1.24); fill-opacity:.95 }
+  }
+  .segment { transform-origin:0 11px; animation:wave 2.8s ease-in-out infinite }
+}
+</style>
+<defs>
+  <linearGradient id="color" gradientUnits="userSpaceOnUse" x1="4" x2="146">
+    <stop stop-color="#0be097"/><stop offset="1" stop-color="#37eaff"/>
+  </linearGradient>
+</defs>
+<rect width="150" height="22" rx="6" fill="#182335"/>
+<g class="segment" fill-opacity="0" style="animation-delay:-4.800s"><rect x="4" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="4" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-4.665s"><rect x="16" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="16" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-4.531s"><rect x="28" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="28" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-4.396s"><rect x="40" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="40" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-4.262s"><rect x="52" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="52" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-4.127s"><rect x="64" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="64" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-3.993s"><rect x="76" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="76" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-3.858s"><rect x="88" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="88" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-3.724s"><rect x="100" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="100" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-3.589s"><rect x="112" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="112" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-3.455s"><rect x="124" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="124" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+<g class="segment" fill-opacity="0" style="animation-delay:-3.320s"><rect x="136" y="5" width="10" height="12" rx="2" fill="url(#color)" fill-opacity="1"/><rect x="136" y="5" width="10" height="12" rx="2" fill="#fff"/></g>
+</svg>
