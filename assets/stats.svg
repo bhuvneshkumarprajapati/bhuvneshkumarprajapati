@@ -1,32 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="190" viewBox="0 0 1000 190">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="486" viewBox="0 0 1000 486">
 <g font-family="monospace" fill="#edf5ff" text-anchor="middle">
 <style>
-@media (prefers-reduced-motion:no-preference) {
-  @keyframes grow {from{transform:scaleX(0)}to{transform:scaleX(1)}}
-  .bar {transform-origin:680px 0; animation:grow 1.2s ease-out both}
-  @keyframes pulse {from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
-  .pulse {animation:pulse 5s linear infinite}
+@media (prefers-reduced-motion:no-preference){
+ @keyframes fill {from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+ @keyframes slide {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ @keyframes fire {50%{transform:translateY(-4px)}}
+ .ring{animation:fill 1.4s ease-out}
+ .langs{transform-origin:584px 78px;animation:slide 1.4s ease-out}
+ .flame{animation:fire 1.9s ease-in-out infinite}
 }
 </style>
-<rect x="0" y="0" width="480" height="190" rx="10" fill="#0d1117"/>
-<rect x="490" y="0" width="510" height="190" rx="10" fill="#0d1117"/>
-<text x="240" y="43" fill="#47ffa5" font-size="18" font-weight="bold">PUBLIC REPOS  /  EXCL. FORKS</text>
-<text x="745" y="43" fill="#47ffa5" font-size="18" font-weight="bold">PRIMARY LANGUAGE BY REPO</text>
-<path d="M30 172H450" stroke="#233144" stroke-width="3"/>
-<path class="pulse" d="M30 172H450" stroke="#51edff" stroke-width="3" stroke-dasharray="56 464"/>
-<text x="80" y="114" fill="#54edff" font-size="40" font-weight="bold">5</text>
-<text x="80" y="151" fill="#eef4ff" font-size="18" font-weight="bold">Repos</text>
-<text x="240" y="114" fill="#54edff" font-size="40" font-weight="bold">12</text>
-<text x="240" y="151" fill="#eef4ff" font-size="18" font-weight="bold">Stars</text>
-<text x="400" y="114" fill="#54edff" font-size="40" font-weight="bold">2</text>
-<text x="400" y="151" fill="#eef4ff" font-size="18" font-weight="bold">Languages</text>
-<text x="590" y="84" fill="#eef4ff" font-size="15" font-weight="bold">JavaScript</text>
-<rect x="680" y="70" width="230" height="14" rx="10" fill="#253046"/>
-<g class="bar" style="animation-delay:0ms"><rect x="680" y="70" width="115.0" height="14" rx="10" fill="#ffce59"/></g>
-<text x="950" y="84" fill="#eef4ff" font-size="15" font-weight="bold">50%</text>
-<text x="590" y="122" fill="#eef4ff" font-size="15" font-weight="bold">Python</text>
-<rect x="680" y="108" width="230" height="14" rx="10" fill="#253046"/>
-<g class="bar" style="animation-delay:150ms"><rect x="680" y="108" width="115.0" height="14" rx="10" fill="#54edff"/></g>
-<text x="950" y="122" fill="#eef4ff" font-size="15" font-weight="bold">50%</text>
+<rect x="1" y="1" width="552" height="230" rx="8" fill="#0d1117" stroke="#9caac0"/>
+<rect x="561" y="1" width="438" height="230" rx="8" fill="#0d1117" stroke="#9caac0"/>
+<rect x="178" y="245" width="644" height="238" rx="9" fill="#0d1117" stroke="#28ff71"/>
+<path d="M393 277V452M607 277V452" stroke="#209655"/>
+<clipPath id="bar"><rect x="584" y="67" width="392" height="11" rx="5"/></clipPath>
+<text x="28" y="40" font-family="Arial, sans-serif" font-size="22" text-anchor="start" font-weight="700" fill="#28ff71">My GitHub Statistics</text>
+<text x="584" y="40" font-family="Arial, sans-serif" font-size="22" text-anchor="start" font-weight="700" fill="#28ff71">My Programming Languages</text>
+<path transform="translate(28 61)" stroke="#27efff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M9 1l2.5 5.3L17 7l-4 4 .9 5.5L9 14l-5 2.5L5 11 1 7l5.5-.7Z"/>
+<text x="59" y="76" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Stars received</text>
+<text x="270" y="76" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">12</text>
+<path transform="translate(28 90)" stroke="#27efff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M1 8a8 8 0 1 1 2 6M1 3v5h5M9 4v5l3 2"/>
+<text x="59" y="105" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Commits</text>
+<text x="270" y="105" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">132</text>
+<path transform="translate(28 119)" stroke="#27efff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M3 5v8M15 13V7q0-4-4-4H9l3-2M9 3l3 3M3 1a2 2 0 1 0 .1 0M3 13a2 2 0 1 0 .1 0M15 13a2 2 0 1 0 .1 0"/>
+<text x="59" y="134" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Pull requests</text>
+<text x="270" y="134" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">122</text>
+<path transform="translate(28 148)" stroke="#27efff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M9 1a8 8 0 1 0 .1 0M9 5v5M9 13v.3"/>
+<text x="59" y="163" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Issues opened</text>
+<text x="270" y="163" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">1</text>
+<path transform="translate(28 177)" stroke="#27efff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M3 15V3q0-2 2-2h10v13H5q-4 0-1 3h11M7 4v6"/>
+<text x="59" y="192" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Repos with commits</text>
+<text x="270" y="192" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">4</text>
+<circle cx="435" cy="122" r="54" stroke="#124730" fill="none" stroke-width="7"/>
+<circle class="ring" cx="435" cy="122" r="54" stroke="#28ff71" fill="none" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="7.32 100" transform="rotate(-90 435 122)"/>
+<text x="435" y="124" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" font-weight="700" fill="#effaff">27</text>
+<text x="435" y="144" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="500" fill="#b4c3d7">active days</text>
+<g clip-path="url(#bar)"><g class="langs">
+<rect x="584" y="67" width="339.97" height="11" rx="0" fill="#f1e05a"/>
+<rect x="923.97" y="67" width="14.61" height="11" rx="0" fill="#663399"/>
+<rect x="938.57" y="67" width="13.58" height="11" rx="0" fill="#3572A5"/>
+<rect x="952.15" y="67" width="6.22" height="11" rx="0" fill="#3178c6"/>
+<rect x="958.37" y="67" width="6.11" height="11" rx="0" fill="#e34c26"/>
+<rect x="964.48" y="67" width="6.1" height="11" rx="0" fill="#89e051"/>
+<rect x="970.58" y="67" width="5.09" height="11" rx="0" fill="#AA6746"/>
+<rect x="975.67" y="67" width="0.33" height="11" rx="0" fill="#384d54"/>
+</g></g>
+<circle cx="590" cy="105" r="6" fill="#f1e05a"/>
+<text x="603" y="110" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">JavaScript (86.73%)</text>
+<circle cx="791" cy="105" r="6" fill="#663399"/>
+<text x="804" y="110" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">CSS (3.73%)</text>
+<circle cx="590" cy="135" r="6" fill="#3572A5"/>
+<text x="603" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Python (3.46%)</text>
+<circle cx="791" cy="135" r="6" fill="#3178c6"/>
+<text x="804" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">TypeScript (1.59%)</text>
+<circle cx="590" cy="165" r="6" fill="#e34c26"/>
+<text x="603" y="170" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">HTML (1.56%)</text>
+<circle cx="791" cy="165" r="6" fill="#89e051"/>
+<text x="804" y="170" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Shell (1.56%)</text>
+<circle cx="590" cy="195" r="6" fill="#AA6746"/>
+<text x="603" y="200" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Solidity (1.30%)</text>
+<circle cx="791" cy="195" r="6" fill="#384d54"/>
+<text x="804" y="200" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Dockerfile (0.08%)</text>
+<circle cx="500" cy="340" r="53" fill="none" stroke="#ff32d7" stroke-width="6"/>
+<circle cx="500" cy="287" r="20" fill="#0d1117"/>
+<path class="flame" fill="#ff32d7" fill-rule="evenodd" d="M498 262C503 276 487 276 488 289A13 13 0 0 0 514 287Q514 278 508 273Q509 280 504 281Q508 271 498 262ZM500 283Q487 295 501 296Q510 295 506 286Q504 291 500 291Z"/>
+<text x="285" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#27efff">277</text>
+<text x="285" y="404" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="500" fill="#dce4ef">Contributions</text>
+<text x="285" y="439" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Dec 28, 2025 – Dec 31, 2026</text>
+<text x="500" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#28ff71">4</text>
+<text x="500" y="421" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="700" fill="#27efff">Current streak</text>
+<text x="500" y="452" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Dec 28 – Dec 31</text>
+<text x="714" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#27efff">8</text>
+<text x="714" y="404" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="500" fill="#dce4ef">Longest streak</text>
+<text x="714" y="439" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Nov 30 – Dec 07</text>
 </g>
 </svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="22" viewBox="0 0 150 22">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ @keyframes load {from{width:0}to{width:150px}}
+ .mask{animation:load 1.35s steps(12,end)}
+}
+</style>
+<defs><clipPath id="load"><rect class="mask" width="150" height="22"/></clipPath></defs>
+<rect width="150" height="22" rx="6" fill="#1d2632"/>
+<g clip-path="url(#load)"><rect x="4" y="4" width="10" height="14" rx="1" fill="#eff6ff"/><rect x="16" y="4" width="10" height="14" rx="1" fill="#eff6ff"/><rect x="28" y="4" width="10" height="14" rx="1" fill="#eff6ff"/><rect x="40" y="4" width="10" height="14" rx="1" fill="#eff6ff"/><rect x="52" y="4" width="10" height="14" rx="1" fill="#364354"/><rect x="64" y="4" width="10" height="14" rx="1" fill="#364354"/><rect x="76" y="4" width="10" height="14" rx="1" fill="#364354"/><rect x="88" y="4" width="10" height="14" rx="1" fill="#364354"/><rect x="100" y="4" width="10" height="14" rx="1" fill="#364354"/><rect x="112" y="4" width="10" height="14" rx="1" fill="#364354"/><rect x="124" y="4" width="10" height="14" rx="1" fill="#364354"/><rect x="136" y="4" width="10" height="14" rx="1" fill="#364354"/></g>
+</svg>

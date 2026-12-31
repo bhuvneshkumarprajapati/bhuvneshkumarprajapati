@@ -31,17 +31,15 @@ I’m exploring how AI can help with repetitive steps in business workflows.
 
 | Project | What I built |
 | --- | --- |
-| <img src="assets/scan.svg" width="66" alt=""><br>[**ChainTrace**](https://github.com/bhuvneshkumarprajapati/ChainTrace) | A QR code lookup for verifying products on a blockchain. I automated smart contract tests and backup recovery checks. <br> `Solidity` `Node.js` `React` |
-| <img src="assets/shipment.svg" width="66" alt=""><br>[**Trace Supply**](https://github.com/bhuvneshkumarprajapati/trace-supply) | A shipment dashboard with APIs for registering shipments, updating their status and reviewing past events. <br> `Django Ninja` `Pydantic` `PostgreSQL` |
-| <img src="assets/filing.svg" width="66" alt=""><br>[**KRA NIL Returns**](https://github.com/bhuvneshkumarprajapati/KRA_App_Backend) | An API that submits NIL returns to the Kenya Revenue Authority and handles expired access tokens. <br> `Java` `Spring Boot` `OkHttp` |
+| <img src="assets/scan.svg" width="66" alt=""><br>[**ChainTrace**](https://github.com/bhuvneshkumarprajapati/ChainTrace)<br>[Live frontend](https://chain-trace-red.vercel.app/) | A QR code lookup for verifying products on a blockchain. I automated smart contract tests and backup recovery checks. <br> `Solidity` `Node.js` `React` |
+| <img src="assets/shipment.svg" width="66" alt=""><br>[**Trace Supply**](https://github.com/bhuvneshkumarprajapati/trace-supply)<br>[Dashboard](https://trace-supply.onrender.com/) · [API docs](https://trace-supply.onrender.com/api/docs) | A shipment dashboard with APIs for registering shipments, updating their status and reviewing past events. <br> `Django Ninja` `Pydantic` `PostgreSQL` |
+| <img src="assets/filing.svg" width="66" alt=""><br>[**KRA NIL Returns**](https://github.com/bhuvneshkumarprajapati/KRA_App_Backend)<br>[Original project frontend](https://file-returns.vercel.app/) | An API that submits NIL returns to the Kenya Revenue Authority and handles expired access tokens. <br> `Java` `Spring Boot` `OkHttp` |
 
 ## 📊 `> ./stats --player=bhuvneshkumarprajapati`
 
-![Public repository statistics and language breakdown](assets/stats.svg)
+![My GitHub statistics, programming languages, contributions, current streak and longest streak](assets/stats.svg)
 
-<p align="center">
-  <img width="590" src="https://streak-stats.demolab.com/?user=bhuvneshkumarprajapati&theme=dark&background=0D1117&border=00F580&ring=FF00DC&fire=FF00DC&currStreakNum=00FF77&sideNums=00EFFF&currStreakLabel=00EFFF" alt="GitHub contribution streak">
-</p>
+<sub>Activity and streaks cover the past year. Stars and language percentages use my public, non-fork repositories. GitHub measures languages by code size.</sub>
 
 ## 🏆 `> unlock --achievements`
 
@@ -54,11 +52,28 @@ I’m exploring how AI can help with repetitive steps in business workflows.
 ## <img src="assets/target.svg" width="28" alt="🎯"> `> cat current_quests.log`
 
 ```diff
-+ [CLEARED]  Verify a product with a QR code
-+ [CLEARED]  Track a shipment from registration to delivery
-+ [CLEARED]  Automate NIL return submissions
-! [NEXT]     Explore AI for business process automation
++ [ACTIVE]   🚀 Building APIs with Python and Java
++ [ACTIVE]   ⛓️ Working on product verification with Solidity
++ [ACTIVE]   💻 Practicing DSA • 250+ LeetCode problems solved
+! [PENDING]  🤖 Explore AI for business workflow automation
+! [PENDING]  🧩 Reach 300 LeetCode problems
+- [LOCKED]   👑 Boss fight • Combine AI, APIs and Web3 in one app
 ```
+
+<div align="center">
+
+**🕹️ Skills across my three featured projects**
+
+| Skill | Project coverage | Share |
+| :--- | :---: | ---: |
+| 🌐 REST APIs | <img src="assets/bar-3.svg" alt="3 of 3 projects"> | **100%** |
+| 🗄️ Databases | <img src="assets/bar-2.svg" alt="2 of 3 projects"> | **67%** |
+| ⚙️ GitHub Actions | <img src="assets/bar-2.svg" alt="2 of 3 projects"> | **67%** |
+| 🐍 Python | <img src="assets/bar-1.svg" alt="1 of 3 projects"> | **33%** |
+| ☕ Java | <img src="assets/bar-1.svg" alt="1 of 3 projects"> | **33%** |
+| ⛓️ Solidity | <img src="assets/bar-1.svg" alt="1 of 3 projects"> | **33%** |
+
+</div>
 
 ## 📡 `> ping --connect`
 
