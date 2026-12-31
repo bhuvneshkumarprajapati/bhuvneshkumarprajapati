@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="44" viewBox="0 0 96 64">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes read{0%,100%{transform:translateY(-19px)}50%{transform:translateY(19px)}}
+.laser{animation:read 3s ease-in-out infinite}
+}
+</style>
+<rect width="96" height="64" rx="12" fill="#101b32"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#5cf7cc" d="M20 21V9H32M64 9H76V21M76 43V55H64M32 55H20V43"/>
+<path stroke="#eeeaff" d="M32 16h12v12H32zM52 16h12v12H52zM32 36h12v12H32zM52 36h4v6h8M52 48h5M64 35v1M64 48v1"/>
+<g class="laser"><path d="M22 32H74" stroke="#e842ba" stroke-width="8" opacity=".4"/><path d="M22 32H74" stroke="#ff80de"/></g></g>
+</svg>

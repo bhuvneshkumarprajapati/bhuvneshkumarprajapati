@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="44" viewBox="0 0 96 64">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes road{to{stroke-dashoffset:48}}
+@keyframes ride{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.road{animation:road 1.8s linear infinite}
+.ride{animation:ride 1.1s ease-in-out infinite}
+}
+</style>
+<rect width="96" height="64" rx="12" fill="#101b32"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#394c73" d="M8 51H88"/>
+<path class="road" stroke="#6aedff" stroke-dasharray="9 15" d="M8 51H88"/>
+<g class="ride"><path fill="#206f93" stroke="#66eaff" d="M24 40V14H56V40zM56 22h11l8 10v8H56z"/>
+<path stroke="#c1faff" d="M63 26v6h10M13 23h5M6 31h12"/>
+<g fill="#092036" stroke="#dafffa"><circle cx="35" cy="43" r="6"/><circle cx="65" cy="43" r="6"/></g></g></g>
+</svg>

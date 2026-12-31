@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 40 40">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes spin{to{transform:rotate(90deg)}}
+.cross{animation:spin 6s ease-in-out infinite;transform-origin:20px 20px}
+}
+</style>
+
+<circle cx="20" cy="20" r="16" fill="#191939" stroke="#2998cb" stroke-width="2"/>
+<circle cx="20" cy="20" r="9" fill="none" stroke="#e362ae" stroke-width="3"/>
+<circle cx="20" cy="20" r="4" fill="#ffffad"/>
+<path class="cross" fill="none" stroke="#5affed" stroke-width="3" d="M20 0v9M20 31v9M0 20h9M31 20h9"/>
+</svg>

@@ -1,16 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="246" viewBox="0 0 1000 246">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes star{0%,100%{opacity:.2}50%{opacity:1}}
+.tw{animation:star 3.5s infinite}
+@keyframes glow{0%,100%{opacity:.6}50%{opacity:1}}
+.halo{animation:glow 5s infinite}
+@keyframes fall{0%,75%{opacity:0;transform:translate(140px,-56px)}82%{opacity:.8}92%,100%{opacity:0;transform:translate(-90px,36px)}}
+.meteor{animation:fall 8s infinite}
+@keyframes scroll{from{transform:translateY(var(--dy))}to{transform:translateY(calc(58px + var(--dy)))}}
+.grid{animation:scroll 4s cubic-bezier(.5,.05,.76,.4) infinite}
+@keyframes blink{50%{opacity:.12}}
+.cursor{animation:blink 1s steps(2,end) infinite}
+@keyframes cycle{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+
+.line0{animation:cycle 15s -2s linear infinite}
+@keyframes show0{0%,33.3%,100%{width:0}10%,28%{width:450.5px}}
+@keyframes move0{0%,33.3%,100%{transform:translateX(-450.5px)}10%,28%{transform:translateX(0)}}
+.reveal0{animation:show0 15s -2s steps(34) infinite}
+.type0{animation:move0 15s -2s steps(34) infinite}
+
+.line1{animation:cycle 15s -12s linear infinite}
+@keyframes show1{0%,33.3%,100%{width:0}10%,28%{width:371.0px}}
+@keyframes move1{0%,33.3%,100%{transform:translateX(-371.0px)}10%,28%{transform:translateX(0)}}
+.reveal1{animation:show1 15s -12s steps(28) infinite}
+.type1{animation:move1 15s -12s steps(28) infinite}
+
+.line2{animation:cycle 15s -7s linear infinite}
+@keyframes show2{0%,33.3%,100%{width:0}10%,28%{width:318.0px}}
+@keyframes move2{0%,33.3%,100%{transform:translateX(-318.0px)}10%,28%{transform:translateX(0)}}
+.reveal2{animation:show2 15s -7s steps(24) infinite}
+.type2{animation:move2 15s -7s steps(24) infinite}
+
+}
+</style>
 <defs>
-<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#09131e"/><stop offset="1" stop-color="#261549"/></linearGradient>
-<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffac60"/><stop offset="1" stop-color="#ff16ce"/></linearGradient>
-<pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#6881ac" opacity=".3"/></pattern>
+  <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".25"><stop stop-color="#081521"/><stop offset=".58" stop-color="#111633"/><stop offset="1" stop-color="#321455"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe78a"/><stop offset=".44" stop-color="#ff8664"/><stop offset="1" stop-color="#ff23a9"/></linearGradient>
+  <linearGradient id="slope" x2="0" y2="1"><stop stop-color="#602fa9"/><stop offset="1" stop-color="#161435"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="black"/><stop offset="1" stop-color="white"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#ff5477" stop-opacity=".62"/><stop offset="1" stop-color="#e72da7" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="1000" height="246" rx="16"/></clipPath>
+  <clipPath id="rays"><circle cx="836" cy="121" r="85"/></clipPath>
+  <clipPath id="floor"><path d="M480 188H1000V246H480Z"/></clipPath>
+<mask id="soft"><rect x="460" y="0" width="240" height="246" fill="url(#fade)"/><rect x="700" width="300" height="246" fill="white"/></mask>
 </defs>
-<rect width="1000" height="220" rx="16" fill="url(#sky)"/>
-<rect width="1000" height="220" fill="url(#dots)"/>
-<circle cx="848" cy="105" r="73" fill="url(#sun)"/>
-<path stroke="#20183c" stroke-width="5" d="M770 93h155M770 107h155M770 121h155M770 135h155"/>
-<path fill="#10172e" stroke="#987aff" stroke-width="2" d="M648 186l91-75 48 37 36-21 43 29 81-69 53 44v64H648Z"/>
-<path fill="#090f20" stroke="#2de2ea" stroke-width="2" d="M615 219l129-70 63 30 50-19 52 12 91-43v90"/>
-<g font-family="monospace" fill="#46feba"><text x="42" y="52" font-size="16" letter-spacing="3">▶ PLAYER 01  /  BKP</text>
-<text x="40" y="113" font-weight="bold" font-size="42" fill="#f4f7ff">Bhuvnesh Kumar Prajapati</text>
-<text x="42" y="162" font-size="20" fill="#66eeff">$ backend development + workflow automation</text>
-<path fill="#46feba" d="M567 145h11v20h-11z"><animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite"/></path></g></svg>
+<g clip-path="url(#frame)">
+<rect width="1000" height="246" fill="url(#sky)"/>
+<circle class="halo" fill="url(#halo)" cx="836" cy="131" r="196"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.0s" cx="947" cy="74" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.4s" cx="366" cy="33" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.6s" cx="455" cy="3" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.8s" cx="923" cy="6" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.0s" cx="431" cy="5" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.2s" cx="367" cy="14" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.3s" cx="801" cy="9" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.8s" cx="991" cy="146" r="1"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.9s" cx="676" cy="80" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.3s" cx="691" cy="164" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.6s" cx="689" cy="133" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.7s" cx="596" cy="29" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-3.2s" cx="338" cy="27" r="1"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-3.3s" cx="921" cy="73" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.3s" cx="802" cy="30" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.4s" cx="814" cy="126" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.9s" cx="998" cy="8" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.1s" cx="402" cy="5" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.2s" cx="828" cy="57" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.4s" cx="824" cy="14" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.5s" cx="967" cy="113" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-1.9s" cx="37" cy="19" r="1"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.2s" cx="973" cy="75" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.3s" cx="93" cy="26" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.7s" cx="259" cy="25" r="1"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.8s" cx="168" cy="3" r="1"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-2.9s" cx="780" cy="87" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-3.0s" cx="913" cy="106" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-3.1s" cx="916" cy="157" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-3.2s" cx="829" cy="105" r="0.6"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-3.3s" cx="709" cy="163" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.2s" cx="790" cy="142" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.3s" cx="563" cy="13" r="1"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.4s" cx="111" cy="6" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.6s" cx="988" cy="143" r="1.25"/>
+<circle fill="#b6e7ff" opacity=".5" class="tw" style="animation-delay:-0.7s" cx="855" cy="110" r="0.6"/>
+
+<g class="meteor" opacity="0"><path d="M700 47l70-28-68 30z" fill="#a5f8ff"/><circle cx="701" cy="48" r="2" fill="white"/></g>
+<g clip-path="url(#rays)">
+<rect fill="url(#sun)" x="751" y="36" width="170" height="170"/>
+<path stroke="#501b5c" stroke-width="3" d="M740 101H930M740 112H930M740 124H930"/>
+<path stroke="#501b5c" stroke-width="6" d="M740 138H930M740 152H930M740 166H930"/>
+</g>
+<g mask="url(#soft)"><path fill="url(#slope)" stroke="#dd79ff" stroke-width="1.8" d="M548 180l107-67 24 8 45-39 58 54 12-5 62 43 71-57 19 7 54-50v130H548Z"/>
+<path fill="#281c5a" d="M724 83l-33 73 39-40 12 10-18-43M927 118l-34 57 40-25zM1000 75l-24 87 24-10Z"/>
+<path fill="#12132f" stroke="#8067f7" stroke-width="2" d="M500 180l140-45 45 33 77-41 70 56 31-23 20 4 75-35 42 15v62H500Z"/>
+<path fill="#0c1126" stroke="#51cffa" stroke-width="2" d="M470 192l130-39 28 9 30-12 80 28 35-8 62 20 77-37 23 7 65-47v96H470Z"/>
+<g clip-path="url(#floor)">
+<path fill="#100e29" d="M480 188H1000V246H480Z"/>
+<path stroke="#f16edc" stroke-width="2" d="M480 189H1000"/>
+<g stroke="#a854e8" stroke-width="1" opacity=".76">
+<path d="M676 189L166 246"/><path d="M692 189L233 246"/><path d="M708 189L300 246"/><path d="M724 189L367 246"/><path d="M740 189L434 246"/><path d="M756 189L501 246"/><path d="M772 189L568 246"/><path d="M788 189L635 246"/><path d="M804 189L702 246"/><path d="M820 189L769 246"/><path d="M836 189L836 246"/><path d="M852 189L903 246"/><path d="M868 189L970 246"/><path d="M884 189L1037 246"/><path d="M900 189L1104 246"/><path d="M916 189L1171 246"/><path d="M932 189L1238 246"/><path class="grid" style="animation-delay:-0.0s;--dy:0px" d="M480 190H1000"/>
+<path class="grid" style="animation-delay:-0.5s;--dy:-1px" d="M480 191H1000"/>
+<path class="grid" style="animation-delay:-1.0s;--dy:-4px" d="M480 194H1000"/>
+<path class="grid" style="animation-delay:-1.5s;--dy:-9px" d="M480 199H1000"/>
+<path class="grid" style="animation-delay:-2.0s;--dy:-16px" d="M480 206H1000"/>
+<path class="grid" style="animation-delay:-2.5s;--dy:-25px" d="M480 215H1000"/>
+<path class="grid" style="animation-delay:-3.0s;--dy:-36px" d="M480 226H1000"/>
+<path class="grid" style="animation-delay:-3.5s;--dy:-49px" d="M480 239H1000"/>
+
+</g></g></g>
+<g font-family="monospace">
+<path fill="#47ffba" d="M44 39l13 8-13 8z"/>
+<text x="72" y="53" fill="#47ffba" font-weight="bold" font-size="17" letter-spacing="3">PLAYER 01 / BKP</text>
+<text x="40" y="116" fill="#f3f6ff" font-size="40" font-weight="bold">Bhuvnesh Kumar Prajapati</text>
+<text x="43" y="171" fill="#47ffba" font-size="23">$</text>
+<clipPath id="line0"><rect class="reveal0" x="70" y="140" width="450.5" height="42"/></clipPath>
+<g class="line0" opacity="1"><text x="70" y="171" font-size="22" textLength="450.5" lengthAdjust="spacingAndGlyphs" fill="#73efff" clip-path="url(#line0)">Backend APIs + workflow automation</text>
+<g class="type0"><rect class="cursor" x="524.5" y="152" width="11" height="22" fill="#4dffbc"/></g></g>
+<clipPath id="line1"><rect class="reveal1" x="70" y="140" width="371.0" height="42"/></clipPath>
+<g class="line1" opacity="0"><text x="70" y="171" font-size="22" textLength="371.0" lengthAdjust="spacingAndGlyphs" fill="#73efff" clip-path="url(#line1)">Blockchain + smart contracts</text>
+<g class="type1"><rect class="cursor" x="445.0" y="152" width="11" height="22" fill="#4dffbc"/></g></g>
+<clipPath id="line2"><rect class="reveal2" x="70" y="140" width="318.0" height="42"/></clipPath>
+<g class="line2" opacity="0"><text x="70" y="171" font-size="22" textLength="318.0" lengthAdjust="spacingAndGlyphs" fill="#73efff" clip-path="url(#line2)">Python / Java / Solidity</text>
+<g class="type2"><rect class="cursor" x="392.0" y="152" width="11" height="22" fill="#4dffbc"/></g></g>
+</g>
+<path d="M44 211h44m8 0h15m8 0h5" stroke="#5afbb9" stroke-width="4"/>
+</g>
+</svg>

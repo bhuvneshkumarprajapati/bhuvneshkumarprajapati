@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116"><g font-family="monospace" fill="#edf5ff" text-anchor="middle"><path fill="#433677" d="M0 42Q240 -20 500 30T1000 25V116H0Z"/><path fill="#324d91" d="M0 25Q280 80 620 43T1000 45V116H0Z"/><text x="500" y="83" fill="#47ffa5" font-size="18" font-weight="bold">B K P   /   PRESS START TO CONTINUE</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="138" viewBox="0 0 1000 138">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes wave{to{transform:translateX(-1000px)}}
+.wave0{animation:wave 14s linear infinite}
+.wave1{animation:wave 11s linear infinite reverse}
+.wave2{animation:wave 8s linear infinite}
+@keyframes play{50%{opacity:.4}}
+.play{animation:play 2.5s ease-in-out infinite}
+}
+</style>
+<g transform="translate(0 38)"><path class="wave0" fill="#583a9f" d="M0 0 q250 -44 500 0t500 0 q250 -44 500 0t500 0v140H0Z"/></g>
+<g transform="translate(0 51)"><path class="wave1" fill="#354da6" d="M0 0 q250 -40 500 0t500 0 q250 -40 500 0t500 0v140H0Z"/></g>
+<g transform="translate(0 64)"><path class="wave2" fill="#192c60" d="M0 0 q250 -42 500 0t500 0 q250 -42 500 0t500 0v140H0Z"/></g>
+
+<text x="500" y="105" font-family="monospace" font-size="21" fill="#c2f5ff" text-anchor="middle" letter-spacing="3" font-weight="bold">BKP / PRESS START TO CONTINUE</text>
+<g class="play" fill="#57ffbe"><path d="M205 89l12 9-12 9zM223 89l12 9-12 9z"/></g>
+<g class="play" fill="#57ffbe"><path d="M795 89l-12 9 12 9zM777 89l-12 9 12 9z"/></g>
+</svg>

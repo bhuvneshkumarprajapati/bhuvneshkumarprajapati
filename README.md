@@ -1,4 +1,4 @@
-![Bhuvnesh Kumar Prajapati — Backend development and workflow automation](assets/banner.svg)
+![Bhuvnesh Kumar Prajapati — Backend development, blockchain and workflow automation](assets/banner.svg)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bhuvneshkumarprajapati&label=PLAYER+VIEWS&color=008751&style=for-the-badge" alt="Profile views">
@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/github/stars/bhuvneshkumarprajapati?label=Loot&color=ce16be&style=for-the-badge" alt="GitHub stars">
 </p>
 
-## 👾 `> whoami` — About Me
+## <img src="assets/bot.svg" width="28" alt="👾"> `> whoami` — About Me
 
 I’m **Bhuvnesh**, a computer science student at Noida Institute of Engineering and Technology (2024–2028). I build APIs in **Python and Java**. My projects let people verify a product with a QR code, follow a shipment’s history, and automate tax filings.
 
@@ -22,16 +22,18 @@ I’m exploring how AI can help with repetitive steps in business workflows.
   <b>🗄️ Databases &amp; DevOps</b><br><br>
   <img src="assets/tools.svg" alt="PostgreSQL, MongoDB, Docker, Git, GitHub Actions, Linux and Postman"><br><br>
   <b>🧩 API Design &amp; Data</b><br><br>
-  <img src="assets/badges.svg" alt="Django Ninja, Pydantic, JWT, SQL, Pandas, NumPy">
+  <img src="assets/badges.svg" alt="Django Ninja, Pydantic, JWT, SQL, Pandas, NumPy"><br><br>
+  <b>⛓️ Blockchain &amp; Web3</b><br><br>
+  <img src="assets/blockchain.svg" alt="Solidity, Ethereum, Polygon, Hardhat, MetaMask and Etherscan">
 </p>
 
 ## 🎮 `> ls projects/` — Featured Builds
 
 | Project | What I built |
 | --- | --- |
-| [**ChainTrace**](https://github.com/bhuvneshkumarprajapati/ChainTrace) | A QR code lookup for verifying products on a blockchain. I automated smart contract tests and backup recovery checks. <br> `Solidity` `Node.js` `React` |
-| [**Trace Supply**](https://github.com/bhuvneshkumarprajapati/trace-supply) | A shipment dashboard with APIs for registering shipments, updating their status and reviewing past events. <br> `Django Ninja` `Pydantic` `PostgreSQL` |
-| [**KRA NIL Returns**](https://github.com/bhuvneshkumarprajapati/KRA_App_Backend) | An API that submits NIL returns to the Kenya Revenue Authority and handles expired access tokens. <br> `Java` `Spring Boot` `OkHttp` |
+| <img src="assets/scan.svg" width="66" alt=""><br>[**ChainTrace**](https://github.com/bhuvneshkumarprajapati/ChainTrace) | A QR code lookup for verifying products on a blockchain. I automated smart contract tests and backup recovery checks. <br> `Solidity` `Node.js` `React` |
+| <img src="assets/shipment.svg" width="66" alt=""><br>[**Trace Supply**](https://github.com/bhuvneshkumarprajapati/trace-supply) | A shipment dashboard with APIs for registering shipments, updating their status and reviewing past events. <br> `Django Ninja` `Pydantic` `PostgreSQL` |
+| <img src="assets/filing.svg" width="66" alt=""><br>[**KRA NIL Returns**](https://github.com/bhuvneshkumarprajapati/KRA_App_Backend) | An API that submits NIL returns to the Kenya Revenue Authority and handles expired access tokens. <br> `Java` `Spring Boot` `OkHttp` |
 
 ## 📊 `> ./stats --player=bhuvneshkumarprajapati`
 
@@ -49,7 +51,7 @@ I’m exploring how AI can help with repetitive steps in business workflows.
 
 [![GitHub contribution calendar](assets/snake.svg)](https://github.com/bhuvneshkumarprajapati)
 
-## 🎯 `> cat current_quests.log`
+## <img src="assets/target.svg" width="28" alt="🎯"> `> cat current_quests.log`
 
 ```diff
 + [CLEARED]  Verify a product with a QR code

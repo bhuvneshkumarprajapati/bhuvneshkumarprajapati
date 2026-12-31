@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 40 40">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes blink{0%,45%,50%,100%{transform:scaleY(1)}47%{transform:scaleY(.15)}}
+.eyes{animation:blink 5s infinite;transform-origin:20px 22px}
+@keyframes bob{50%{transform:translateY(3px)}}
+.bot{animation:bob 3s ease-in-out infinite}
+}
+</style>
+
+<g class="bot"><path d="M19 5h2v7h-2zM2 18h36v9H2z" fill="#8c7cff"/>
+<path d="M9 10h22v3h3v18h-4v3H10v-3H6V13h3z" fill="#7cf6ff"/>
+<path d="M10 16h20v13H10z" fill="#111632"/>
+<path class="eyes" fill="#4bffd1" d="M14 19h3v7h-3zM23 19h3v7h-3z"/>
+<path fill="#ff70d9" d="M17 3h6v6h-6z"/></g>
+</svg>

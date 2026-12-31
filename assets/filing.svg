@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="44" viewBox="0 0 96 64">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes confirm{0%,67%{stroke-dashoffset:0}77%,82%{stroke-dashoffset:23}100%{stroke-dashoffset:0}}
+.check{stroke-dasharray:23;animation:confirm 4.8s infinite ease-in-out}
+}
+</style>
+<rect width="96" height="64" rx="12" fill="#101b32"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#392958" stroke="#c39cff" d="M30 10h24l11 11v33H30zM54 10v12h11"/>
+<path stroke="#efe3ff" d="M38 23h8M38 31h17M38 39h10"/>
+<circle cx="64" cy="42" r="14" fill="#123445" stroke="#6dffd2"/>
+<path class="check" stroke-width="4" stroke="#6dffd2" d="M57 42l5 5 9-10"/></g>
+</svg>
