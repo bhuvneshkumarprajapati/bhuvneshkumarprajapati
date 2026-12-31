@@ -43,7 +43,7 @@ I’m exploring how AI can help with repetitive steps in business workflows.
 
 ## 🏆 `> unlock --achievements`
 
-<p align="center"><img src="assets/awards.svg" alt="90+ pull requests merged • 12 ChainTrace checks passed • 3 featured builds"></p>
+<p align="center"><img src="assets/achievements-90-merged.svg" alt="90+ pull requests merged • 12 ChainTrace checks passed • 3 featured builds"></p>
 
 ## 🐍 `> ./snake.exe --eat-contributions`
 
