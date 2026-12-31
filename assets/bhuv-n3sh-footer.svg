@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168">
-<title>Bhuvnesh • Press start to continue</title>
+<title>BHUV.N3SH • Press start to continue</title>
 <defs>
  <linearGradient id="night" x1="0" x2="0" y1="0" y2="1">
   <stop stop-color="#203770"/><stop offset="1" stop-color="#101736"/>
  </linearGradient>
+<linearGradient id="mint"><stop stop-color="#54ffbd"/><stop offset="1" stop-color="#62ddff"/></linearGradient>
+<clipPath id="shine"><path class="beam" d="M235 70h72l-20 46h-72z"/></clipPath>
 </defs>
 <style>
 @media (prefers-reduced-motion:no-preference) {
 
+@keyframes shine{0%{transform:translateX(0)}65%,100%{transform:translateX(420px)}}
+.beam{animation:shine 3.8s ease-in-out infinite}
 @keyframes wave{to{transform:translateX(-1000px)}}
 .wave0{animation:wave 14s linear infinite}
 .wave1{animation:wave 11s linear infinite reverse}
@@ -21,7 +25,8 @@
 <g transform="translate(0 64)"><path class="wave2" fill="url(#night)" d="M0 0 q250 -42 500 0t500 0 q250 -42 500 0t500 0v178H0Z"/></g>
 
 <g font-family="monospace" text-anchor="middle" font-weight="bold">
- <text x="500" y="109" font-size="39" letter-spacing="-1"><tspan fill="#51ffbe">&lt;</tspan><tspan fill="#f0f8ff">Bhuvnesh</tspan><tspan fill="#63e6ff"> /</tspan><tspan fill="#51ffbe">&gt;</tspan></text>
+ <text x="500" y="109" font-size="40" letter-spacing="5" fill="url(#mint)">BHUV.N3SH</text>
+ <text x="500" y="109" font-size="40" letter-spacing="5" fill="#ffffff" clip-path="url(#shine)">BHUV.N3SH</text>
  <text x="500" y="143" font-size="16" letter-spacing="3" fill="#acccff">PRESS START TO CONTINUE</text>
 </g>
 <g fill="#57ffbe">
