@@ -6,11 +6,19 @@
   <img src="https://img.shields.io/github/stars/bhuvneshkumarprajapati?label=Loot&color=ce16be&style=for-the-badge" alt="GitHub stars">
 </p>
 
-## <img src="assets/bot.svg" width="28" alt="👾"> `> whoami` — About Me
+---
 
-I’m **Bhuvnesh**, a computer science student at Noida Institute of Engineering and Technology (2024–2028). I build APIs in **Python and Java**. My projects let people verify a product with a QR code, follow a shipment’s history, and automate tax filings.
+## 👨‍💻 About Me
 
-I’m exploring how AI can help with repetitive steps in business workflows.
+I’m Bhuvnesh, a Computer Science student who builds backend services for tasks like tracking shipments and filing tax returns.
+
+- 🎓 Pursuing a B.Tech in Computer Science & Engineering at Noida Institute of Engineering and Technology (2024–2028).
+- 💻 Practicing data structures and algorithms on LeetCode.
+- ⚙️ Building REST APIs with Java and Spring Boot, and with Python and Django Ninja.
+- ⛓️ Using Solidity smart contracts and QR codes to verify products in ChainTrace.
+- 📦 Tracking shipment history in Trace Supply with Django and PostgreSQL.
+- 🛠️ Automating backend tests, smart contract tests and Docker image checks with GitHub Actions.
+- 🤖 Exploring how AI can help automate repetitive tasks in business workflows.
 
 ## ⚔️ `> cat inventory.txt` — Skill Tree
 
