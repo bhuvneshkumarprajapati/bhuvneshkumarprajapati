@@ -6,6 +6,10 @@
   <img src="https://img.shields.io/github/stars/bhuvneshkumarprajapati?label=Loot&color=ce16be&style=for-the-badge" alt="GitHub stars">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%2C%20AI%20%26%20Android-238636?style=for-the-badge" alt="Focus: Full-Stack, AI &amp; Android">
+</p>
+
 ---
 
 ## 👨‍💻 About Me
