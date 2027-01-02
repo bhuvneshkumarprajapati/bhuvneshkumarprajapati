@@ -3,7 +3,7 @@
 <style>@media (prefers-reduced-motion:reduce){.snake{display:none}}</style>
 <rect x="0" y="0" width="1000" height="216" rx="10" fill="#0e1726"/>
 <text x="156" y="38" fill="#54edff" font-size="18" font-weight="bold">CONTRIBUTION ACTIVITY</text>
-<text x="810" y="38" fill="#eef4ff" font-size="15" font-weight="bold">2025-12-28 / 2027-01-01</text>
+<text x="810" y="38" fill="#eef4ff" font-size="15" font-weight="bold">2025-12-28 / 2027-01-02</text>
 <rect x="25" y="65" width="14" height="14" rx="3" fill="#202e40"/>
 <rect x="25" y="83" width="14" height="14" rx="3" fill="#202e40"/>
 <rect x="25" y="101" width="14" height="14" rx="3" fill="#202e40"/>
@@ -373,8 +373,9 @@
 <rect x="961" y="101" width="14" height="14" rx="3" fill="#174669"/>
 <rect x="961" y="119" width="14" height="14" rx="3" fill="#174669"/>
 <rect x="961" y="137" width="14" height="14" rx="3" fill="#174669"/>
-<rect x="961" y="155" width="14" height="14" rx="3" fill="#202e40"/>
-<defs><path id="route" d="M25 65H511V173H691V65H745V173H871V155V137V119V101H889V83V101V119V137V155V173H907V137V83V65H925V173H943V155V137V119V101V65H961V83V101V119V137V191H25Z"/></defs><g class="snake">
+<rect x="961" y="155" width="14" height="14" rx="3" fill="#174669"/>
+<rect x="961" y="173" width="14" height="14" rx="3" fill="#174669"/>
+<defs><path id="route" d="M25 65H511V173H691V65H745V173H871V155V137V119V101H889V83V101V119V137V155V173H907V137V83V65H925V173H943V155V137V119V101V65H961V83V101V119V137V155V173V191H25Z"/></defs><g class="snake">
 <g transform="translate(7 7)"><g><animateMotion dur="25.895s" begin="-6.303s" repeatCount="indefinite" rotate="auto"><mpath xlink:href="#route"/></animateMotion>
 <rect x="-7" y="-7" width="14" height="14" rx="4" fill="#69246a"/>
 </g></g>

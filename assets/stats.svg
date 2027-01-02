@@ -22,7 +22,7 @@
 <text x="270" y="76" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">13</text>
 <path transform="translate(28 90)" stroke="#27efff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M1 8a8 8 0 1 1 2 6M1 3v5h5M9 4v5l3 2"/>
 <text x="59" y="105" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Commits</text>
-<text x="270" y="105" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">139</text>
+<text x="270" y="105" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">140</text>
 <path transform="translate(28 119)" stroke="#27efff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M3 5v8M15 13V7q0-4-4-4H9l3-2M9 3l3 3M3 1a2 2 0 1 0 .1 0M3 13a2 2 0 1 0 .1 0M15 13a2 2 0 1 0 .1 0"/>
 <text x="59" y="134" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Pull requests</text>
 <text x="270" y="134" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">122</text>
@@ -33,44 +33,44 @@
 <text x="59" y="192" font-family="Arial, sans-serif" font-size="17" text-anchor="start" font-weight="600" fill="#dce4ef">Repos with commits</text>
 <text x="270" y="192" font-family="Arial, sans-serif" font-size="18" text-anchor="start" font-weight="700" fill="#dce4ef">4</text>
 <circle cx="435" cy="122" r="54" stroke="#124730" fill="none" stroke-width="7"/>
-<circle class="ring" cx="435" cy="122" r="54" stroke="#28ff71" fill="none" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="7.30 100" transform="rotate(-90 435 122)"/>
-<text x="435" y="124" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" font-weight="700" fill="#effaff">27</text>
+<circle class="ring" cx="435" cy="122" r="54" stroke="#28ff71" fill="none" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="7.82 100" transform="rotate(-90 435 122)"/>
+<text x="435" y="124" font-family="Arial, sans-serif" font-size="32" text-anchor="middle" font-weight="700" fill="#effaff">29</text>
 <text x="435" y="144" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="500" fill="#b4c3d7">active days</text>
 <g clip-path="url(#bar)"><g class="langs">
-<rect x="584" y="67" width="333.06" height="11" rx="0" fill="#f1e05a"/>
-<rect x="917.06" y="67" width="20.21" height="11" rx="0" fill="#663399"/>
-<rect x="937.26" y="67" width="12.94" height="11" rx="0" fill="#3572A5"/>
-<rect x="950.2" y="67" width="10.58" height="11" rx="0" fill="#e34c26"/>
-<rect x="960.79" y="67" width="5.26" height="11" rx="0" fill="#AA6746"/>
-<rect x="966.05" y="67" width="4.8" height="11" rx="0" fill="#3178c6"/>
-<rect x="970.85" y="67" width="4.71" height="11" rx="0" fill="#89e051"/>
-<rect x="975.55" y="67" width="0.45" height="11" rx="0" fill="#8999ad"/>
+<rect x="584" y="67" width="335.79" height="11" rx="0" fill="#f1e05a"/>
+<rect x="919.79" y="67" width="19.43" height="11" rx="0" fill="#663399"/>
+<rect x="939.22" y="67" width="12.15" height="11" rx="0" fill="#3572A5"/>
+<rect x="951.37" y="67" width="10.34" height="11" rx="0" fill="#e34c26"/>
+<rect x="961.71" y="67" width="4.94" height="11" rx="0" fill="#AA6746"/>
+<rect x="966.65" y="67" width="4.5" height="11" rx="0" fill="#3178c6"/>
+<rect x="971.16" y="67" width="4.42" height="11" rx="0" fill="#89e051"/>
+<rect x="975.58" y="67" width="0.42" height="11" rx="0" fill="#8999ad"/>
 </g></g>
 <circle cx="590" cy="105" r="6" fill="#f1e05a"/>
-<text x="603" y="110" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">JavaScript (84.96%)</text>
+<text x="603" y="110" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">JavaScript (85.66%)</text>
 <circle cx="791" cy="105" r="6" fill="#663399"/>
-<text x="804" y="110" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">CSS (5.15%)</text>
+<text x="804" y="110" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">CSS (4.96%)</text>
 <circle cx="590" cy="135" r="6" fill="#3572A5"/>
-<text x="603" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Python (3.30%)</text>
+<text x="603" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Python (3.10%)</text>
 <circle cx="791" cy="135" r="6" fill="#e34c26"/>
-<text x="804" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">HTML (2.70%)</text>
+<text x="804" y="140" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">HTML (2.64%)</text>
 <circle cx="590" cy="165" r="6" fill="#AA6746"/>
-<text x="603" y="170" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Solidity (1.34%)</text>
+<text x="603" y="170" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Solidity (1.26%)</text>
 <circle cx="791" cy="165" r="6" fill="#3178c6"/>
-<text x="804" y="170" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">TypeScript (1.22%)</text>
+<text x="804" y="170" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">TypeScript (1.15%)</text>
 <circle cx="590" cy="195" r="6" fill="#89e051"/>
-<text x="603" y="200" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Shell (1.20%)</text>
+<text x="603" y="200" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Shell (1.13%)</text>
 <circle cx="791" cy="195" r="6" fill="#8999ad"/>
 <text x="804" y="200" font-family="Arial, sans-serif" font-size="15" text-anchor="start" font-weight="500" fill="#dce4ef">Other (0.11%)</text>
 <circle cx="500" cy="340" r="53" fill="none" stroke="#ff32d7" stroke-width="6"/>
 <circle cx="500" cy="287" r="20" fill="#0d1117"/>
 <path class="flame" fill="#ff32d7" fill-rule="evenodd" d="M498 262C503 276 487 276 488 289A13 13 0 0 0 514 287Q514 278 508 273Q509 280 504 281Q508 271 498 262ZM500 283Q487 295 501 296Q510 295 506 286Q504 291 500 291Z"/>
-<text x="285" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#27efff">285</text>
+<text x="285" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#27efff">287</text>
 <text x="285" y="404" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="500" fill="#dce4ef">Contributions</text>
-<text x="285" y="439" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Dec 28, 2025 – Jan 01, 2027</text>
-<text x="500" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#28ff71">4</text>
+<text x="285" y="439" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Dec 28, 2025 – Jan 02, 2027</text>
+<text x="500" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#28ff71">6</text>
 <text x="500" y="421" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="700" fill="#27efff">Current streak</text>
-<text x="500" y="452" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Dec 28 – Dec 31</text>
+<text x="500" y="452" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Dec 28, 2026 – Jan 02, 2027</text>
 <text x="714" y="353" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="700" fill="#27efff">8</text>
 <text x="714" y="404" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" font-weight="500" fill="#dce4ef">Longest streak</text>
 <text x="714" y="439" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="500" fill="#a7b4c6">Nov 30 – Dec 07</text>
